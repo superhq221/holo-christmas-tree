@@ -1,0 +1,39 @@
+{
+  "name": "全息圣诞树",
+  "version": "2.17",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "firmware/bootloader.bin",
+          "offset": 0,
+          "size": 15088,
+          "sha256": "d0b02b860147ace6a607985a3123a977b9451fa5d54a24ca6db59be4a2e4c345",
+          "md5": "f2a433bfb512f5aa8dd3e45e3ab091cb"
+        },
+        {
+          "path": "firmware/partitions.bin",
+          "offset": 32768,
+          "size": 3072,
+          "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1",
+          "md5": "a039c66cd3488176037b616b7595fe72"
+        },
+        {
+          "path": "firmware/boot_app0.bin",
+          "offset": 57344,
+          "size": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+          "md5": "e6327541e2dc394ca2c3b3280ac0f39f"
+        },
+        {
+          "path": "firmware/application.bin",
+          "offset": 65536,
+          "size": 599984,
+          "sha256": "b3b7a83f77becdcf9e7fb487f9a27393e2c09ce9451b98a1e738eb0e8507dba8",
+          "md5": "d745a6b60caa978bb32c53e641f4f5c8"
+        }
+      ]
+    }
+  ]
+}
