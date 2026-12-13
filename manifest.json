@@ -1,6 +1,6 @@
 {
   "name": "全息圣诞树",
-  "version": "2.17",
+  "version": "2.17-180",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
@@ -29,9 +29,9 @@
         {
           "path": "firmware/application.bin",
           "offset": 65536,
-          "size": 599984,
-          "sha256": "b3b7a83f77becdcf9e7fb487f9a27393e2c09ce9451b98a1e738eb0e8507dba8",
-          "md5": "d745a6b60caa978bb32c53e641f4f5c8"
+          "size": 600016,
+          "sha256": "f1a97ccb20e9fb7613dde2b6f4e7996e7430412894cc9298487ecdd705754381",
+          "md5": "8649dceed324b77361c1fdaba6b15811"
         }
       ]
     }

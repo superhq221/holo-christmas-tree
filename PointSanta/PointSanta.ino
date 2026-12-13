@@ -45,8 +45,11 @@ void sampleMotion(void *) {
       float gx, gy, gz;
       bool haveGyro = gyroOK && imu.getGyroscope(gx, gy, gz);
       const uint32_t now=millis();
+      // The screen turns around its normal, so both in-plane IMU axes reverse.
+      x = -x;
+      y = -y;
       const int gust=shake.sample(x,y,z,now);
-      bool tapped=motion.sample(x,y,z,now,haveGyro?gy:0.f) && !shake.inSwing(now);
+      bool tapped=motion.sample(x,y,z,now,haveGyro?-gy:0.f) && !shake.inSwing(now);
       if(gust || tapped){
         const Gesture event={motion.tap,gust};
         const bool queued=xQueueSend(tapEvents,&event,0)==pdTRUE;
@@ -68,7 +71,7 @@ void sampleMotion(void *) {
 void setup() {
   Serial.begin(115200);
   tft.init();
-  tft.setRotation(0);
+  tft.setRotation(2);
   pinMode(TFT_BL, OUTPUT);
   digitalWrite(TFT_BL, TFT_BACKLIGHT_ON);
   tft.fillScreen(TFT_BLACK);
@@ -89,7 +92,7 @@ void setup() {
   if (sensorOK)
     sensorOK = xTaskCreatePinnedToCore(sampleMotion, "QMI8658", 4096, nullptr, 2, nullptr, 0) ==
                pdPASS;
-  Serial.printf("PointSanta V2.17 | 240x240 ST7789 | QMI8658=%s gyro=%s | PSRAM=%u\n",
+  Serial.printf("PointSanta V2.17 (180 deg) | 240x240 ST7789 | QMI8658=%s gyro=%s | PSRAM=%u\n",
                 sensorOK ? "ready" : "unavailable", gyroOK ? "ready" : "unavailable",
                 ESP.getPsramSize());
   reportAt = millis();

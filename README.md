@@ -8,6 +8,8 @@
 
 ## 怎么玩
 
+将 USB 接口朝远离自己的一侧摆放。180° 版的画面、雪橇滑行和敲击落雪都按这个观看方向显示。
+
 - 轻敲左、中、右区域，礼物盒或圣诞袜会在对应范围内随机落下。同一片天空会飘下更多雪花，每一颗随自己的速度和气流散开。
 - 平时有 115 颗雪花。每次轻敲触发一阵 80 颗的雪，同时最多 350 颗。额外雪花落地后逐渐退回常态。
 - 轻轻倾斜板子，圣诞老人会驾着金色雪橇滑行。雪橇能在空中接住礼物，也能拾取落在地上的礼物。
@@ -27,7 +29,7 @@
 
 ## 固件和源码
 
-版本 V2.17。网页内置 esptool-js 0.7.1。每段下载文件先检查 SHA-256，写入后再核对板端 MD5。镜像位于 `firmware/`，地址、大小和摘要见 [manifest.json](manifest.json)。
+版本 V2.17（180°）。网页内置 esptool-js 0.7.1。每段下载文件先检查 SHA-256，写入后再核对板端 MD5。镜像位于 `firmware/`，地址、大小和摘要见 [manifest.json](manifest.json)。
 
 可用 Arduino IDE 打开 `PointSanta/PointSanta.ino`。使用 Espressif Arduino ESP32 核心 2.0.12、TFT_eSPI 2.5.43、SensorLib 0.2.0，选择 ESP32S3 Dev Module、16 MB Flash 和 OPI PSRAM。实测的开发板选项在 `PointSanta/sketch.yaml`，屏幕引脚保存在 `PointSanta/build_opt.h`。
 
