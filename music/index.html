@@ -23,10 +23,12 @@ a{color:#aceccc;text-underline-offset:4px}h1{font-size:clamp(29px,4vw,40px)}stro
 <p>播放需要外接 I²S 功放和喇叭。功放 BCLK 接 GPIO1，LRC 接 GPIO2，DIN 接 GPIO4。断电后接线，按模块要求供电并与主板共地。</p>
 <details><summary>敲击节奏与互动玩法</summary>
 <p>每两下间隔约 0.15 到 0.30 秒。单敲或双敲会触发局部落雪和礼物，倾斜控制雪橇，摇晃触发暴风雪。调音期间倾斜只控制音量。</p>
+<p>右上角的小点表示已识别的敲击次数。暂停时显示双竖线，续播时显示三角形。</p>
 <p>音量共有五档，首次默认为 80%。调节后放平，音量条消失时保存。重启会从头播放。</p></details>
 <details><summary>查看适配引脚</summary><p>屏幕 SCLK 40、MOSI 41、CS 39、DC 38、RST 42，背光 GPIO 20 高电平点亮。QMI8658 使用 SDA 47、SCL 48。</p></details>
 <p>在电脑的 Chrome 或 Edge 中打开本页，用 USB 数据线连接板子，关闭占用串口的软件。</p>
 <label><input type="checkbox" id="consent"> 我的板子配置相符，我已备份需要保留的内容，并同意覆盖板上程序和分区表。</label>
 <button type="button" id="install" disabled>选择设备并烧录音乐版</button><progress id="progress" max="100" value="0" hidden></progress><p role="status" id="status">正在加载烧录工具…</p>
 <noscript>请启用 JavaScript 以使用网页烧录。</noscript></section>
+<small><a href="https://github.com/superhq221/holo-christmas-tree/tree/main/music">音乐版接线说明与源码</a></small>
 </main><script type="module" src="install.js"></script></body></html>
